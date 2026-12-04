@@ -1,0 +1,6 @@
+Q1: The package has needs test as its saying it wrong run unless test was run sucessfully.
+if any of the tests fail then the package never runs.
+Q2: Continous delivery is human reviewed as humans review changes and test them before approval and
+realse, while continious deployment automatically reviews changes then deploys them without humans
+Q3: Jenkins is on device and you have much more control being able to chose updateds and version 
+and download it on the system versus github actions which is built into git hub and managed by them
